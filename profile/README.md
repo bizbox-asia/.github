@@ -24,9 +24,9 @@
 | **[`a2a`](https://github.com/bizbox-asia/a2a)** | Agent Mesh | Rust · Iroh QUIC · MCP | Single binary turning every machine running your AI coding agents into one named A2A mesh — no open ports, no VPN. |
 | **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | Device Automation | Rust · ADB · 30 MCP Tools | Pure-Rust ADB client & screen mirror (`box-mirror`), up to **823× faster** with structured UI trees and direct UTF-8 input. |
 | **[`box-control`](https://github.com/bizbox-asia/box-control)** | Control Layer | *Coming Soon* | Upcoming control companion in the `box-*` automation ecosystem. |
-| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Native Speech / TTS | C++17/ggml · GGUF v3 · Python | Independent native multi-speaker TTS engine (zero third-party model adapters), optimized for 6-tone Vietnamese and dialogue. |
-| **`creator-studio`** | Production Studio | React 19 · TypeScript · Vite 8 | Animation & film production management — characters, worlds, scripts, storyboards, timelines, jobs, reviews, and publishing. |
-| **`meta-engine`** | Dynamic Data & Schema | Go · PostgreSQL · React | Headless dynamic schema & data engine with live DB sync (`metasync`), instant OpenAPI 3.1, safe migrations, and fine-grained RBAC. |
+| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Native Speech / TTS | *Coming Soon* · C++17/ggml · GGUF v3 | Independent native multi-speaker TTS engine (zero third-party model adapters), optimized for 6-tone Vietnamese and dialogue. |
+| **`creator-studio`** | Production Studio | *Coming Soon* · React 19 · TypeScript | Animation & film production management — characters, worlds, scripts, storyboards, timelines, jobs, reviews, and publishing. |
+| **`meta-engine`** | Dynamic Data & Schema | *Coming Soon* · Go · PostgreSQL · React | Headless dynamic schema & data engine with live DB sync (`metasync`), instant OpenAPI 3.1, safe migrations, and fine-grained RBAC. |
 
 ---
 
@@ -48,18 +48,18 @@ ADB rewritten in Rust — shipping as a Rust library, host CLI, **30-tool MCP se
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *Coming Soon*
 Companion control layer for the `box-*` ecosystem. Repository initialized — details and releases coming soon.
 
-### [`biz-voice`](https://github.com/bizbox-asia/biz-voice) — Native Multi-Speaker TTS Engine
+### [`biz-voice`](https://github.com/bizbox-asia/biz-voice) — Native Multi-Speaker TTS Engine (*Coming Soon*)
 An independent, pure-native TTS engine with **zero third-party model adapters** and no PyTorch/Triton in production, built on a unified **`BizVoice AR-CALM-Vocos`** GGUF v3 architecture (`Lite` ~114M & `Pro` ~400M–500M).
 - **Universal hardware reach**: Runs from **2 GB RAM office CPUs** (`AVX2` without VNNI) and **Pascal GPUs (`GTX 1080 Ti`)** to modern GPUs via C++17/`ggml` workers and HTTP + WebSocket streaming.
 - **Vietnamese-first & broadcast-safe**: Tuned for 6-tone Vietnamese, EN-VI code-switching, and multi-speaker dialogue (`stereo_split`, `-1.0 dBTP` true-peak limiter with 0 clipping).
 - **Commercial-safe by construction**: Fail-closed `bundle_manifest.json` verification and 13 hard guardrails enforcing Apache 2.0 / MIT / CC0 assets only.
 
-### `creator-studio` — Animation & Film Production Studio
+### `creator-studio` — Animation & Film Production Studio (*Coming Soon*)
 End-to-end production management workspace (`@bizbox/creator-studio`) built with **React 19, Vite 8, TypeScript, and Tailwind CSS v4**.
 - **Full production pipeline**: Vertical-slice modules for briefs, scripts, characters, worlds, moodboards, storyboards, assets, timelines, render jobs, reviews, and publishing.
 - **Design & AI ready**: Powered by `@bizbox/design-system` (WCAG AA audited across 8 presets × 2 modes), `@tanstack/react-router`, and backend AI assistant integration (`creator-svc`).
 
-### `meta-engine` — Headless Dynamic Schema & Data Engine
+### `meta-engine` — Headless Dynamic Schema & Data Engine (*Coming Soon*)
 Independent metadata and dynamic data platform built with **Go, PostgreSQL, and React**.
 - **Pluggable DataSource & `metasync`**: Connect directly to existing PostgreSQL databases without forcing schema rewrites, and auto-generate REST + OpenAPI 3.1 endpoints.
 - **Safe Schema Versioning**: `Draft → Diff → Safe Migration Preview → Publish → Rollback`, plus dual auth, field/row-level RBAC, and transactional outbox webhooks.

@@ -24,9 +24,9 @@
 | **[`a2a`](https://github.com/bizbox-asia/a2a)** | Mạng lưới Agent | Rust · Iroh QUIC · MCP | Binary Rust đơn nhất kết nối mọi máy chạy AI coding agent thành một mạng lưới định danh thống nhất — không cần mở port, không VPN. |
 | **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | Tự động hóa thiết bị | Rust · ADB · 30 MCP Tools | ADB client & screen mirror (`box-mirror`) viết hoàn toàn bằng Rust, nhanh hơn tới **823×** với UI tree có cấu trúc và nhập UTF-8 trực tiếp. |
 | **[`box-control`](https://github.com/bizbox-asia/box-control)** | Lớp điều khiển | *Sắp ra mắt* | Thành phần điều khiển đồng hành trong hệ sinh thái tự động hóa `box-*`. |
-| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Giọng nói / TTS | C++17/ggml · GGUF v3 · Python | Native TTS Engine độc lập đa vai (không adapter model bên thứ ba), tối ưu cho Tiếng Việt 6 thanh điệu và hội thoại. |
-| **`creator-studio`** | Studio sản xuất | React 19 · TypeScript · Vite 8 | Quản lý sản xuất phim & hoạt hình — nhân vật, thế giới, kịch bản, storyboard, timeline, job render, duyệt bài và xuất bản. |
-| **`meta-engine`** | Dữ liệu & Schema động | Go · PostgreSQL · React | Headless Dynamic Schema & Data Engine hỗ trợ đồng bộ DB trực tiếp (`metasync`), sinh OpenAPI 3.1 tức thì, migration an toàn và RBAC chi tiết. |
+| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Giọng nói / TTS | *Sắp ra mắt* · C++17/ggml · GGUF v3 | Native TTS Engine độc lập đa vai (không adapter model bên thứ ba), tối ưu cho Tiếng Việt 6 thanh điệu và hội thoại. |
+| **`creator-studio`** | Studio sản xuất | *Sắp ra mắt* · React 19 · TypeScript | Quản lý sản xuất phim & hoạt hình — nhân vật, thế giới, kịch bản, storyboard, timeline, job render, duyệt bài và xuất bản. |
+| **`meta-engine`** | Dữ liệu & Schema động | *Sắp ra mắt* · Go · PostgreSQL · React | Headless Dynamic Schema & Data Engine hỗ trợ đồng bộ DB trực tiếp (`metasync`), sinh OpenAPI 3.1 tức thì, migration an toàn và RBAC chi tiết. |
 
 ---
 
@@ -48,18 +48,18 @@ ADB viết lại bằng Rust — phát hành dưới dạng thư viện Rust, CL
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *Sắp ra mắt*
 Lớp điều khiển đồng hành cho hệ sinh thái `box-*`. Kho mã nguồn đã được khởi tạo — thông tin chi tiết và bản phát hành sẽ cập nhật sớm.
 
-### [`biz-voice`](https://github.com/bizbox-asia/biz-voice) — Native Multi-Speaker TTS Engine
+### [`biz-voice`](https://github.com/bizbox-asia/biz-voice) — Native Multi-Speaker TTS Engine (*Sắp ra mắt*)
 Native TTS Engine độc lập, **không dùng adapter model bên thứ ba** và không cần PyTorch/Triton ở production, xây dựng trên một kiến trúc lõi thống nhất **`BizVoice AR-CALM-Vocos`** chuẩn GGUF v3 (2 cỡ `Lite` ~114M & `Pro` ~400M–500M).
 - **Chạy xuyên suốt mọi phần cứng**: Từ **CPU văn phòng RAM 2 GB** (`AVX2` không VNNI) và **GPU Pascal (`GTX 1080 Ti`)** tới GPU hiện đại qua worker C++17/`ggml` cùng HTTP + WebSocket streaming.
 - **Tiếng Việt 6 thanh điệu & chuẩn phát sóng**: Hỗ trợ EN-VI code-switching, hội thoại đa vai (`stereo_split`), và true-peak limiter `-1.0 dBTP` cam kết 0 clip.
 - **100% sạch bản quyền thương mại**: Kiểm toán `bundle_manifest.json` fail-closed và 13 hard guardrails chỉ cho phép tài sản Apache 2.0 / MIT / CC0.
 
-### `creator-studio` — Studio Quản lý Sản xuất Phim & Hoạt hình
+### `creator-studio` — Studio Quản lý Sản xuất Phim & Hoạt hình (*Sắp ra mắt*)
 Không gian quản lý sản xuất toàn diện (`@bizbox/creator-studio`) xây dựng với **React 19, Vite 8, TypeScript và Tailwind CSS v4**.
 - **Quy trình sản xuất khép kín**: Các module theo kiến trúc VSA cho brief, kịch bản, nhân vật, thế giới, moodboard, storyboard, tài nguyên, timeline, job render, review và xuất bản.
 - **Hệ thống thiết kế & AI**: Sử dụng `@bizbox/design-system` (kiểm định tương phản WCAG AA trên 8 preset × 2 mode), `@tanstack/react-router` và tích hợp trợ lý AI qua `creator-svc`.
 
-### `meta-engine` — Headless Dynamic Schema & Data Engine
+### `meta-engine` — Headless Dynamic Schema & Data Engine (*Sắp ra mắt*)
 Nền tảng metadata và dữ liệu động độc lập xây dựng với **Go, PostgreSQL và React**.
 - **Pluggable DataSource & `metasync`**: Cắm trực tiếp vào cơ sở dữ liệu PostgreSQL sẵn có mà không ép sửa bảng cũ, tự động sinh REST API + OpenAPI 3.1.
 - **Quản lý phiên bản Schema an toàn**: Luồng `Draft → Diff → Safe Migration Preview → Publish → Rollback`, xác thực kép, phân quyền RBAC tới từng trường/dòng và webhook outbox.
