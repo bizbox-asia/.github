@@ -43,6 +43,8 @@ ADB rewritten in Rust — shipping as a Rust library, host CLI, **30-tool MCP se
 - **Up to 823× faster**: 1.51 ms cached 720p screenshots and 3.82 ms UI tree snapshots over USB.
 - **Agent-native**: Structured UI tree snapshotting, node-targeted taps/swipes, and direct UTF-8 text injection (Vietnamese diacritics & emoji without keyboard mangling).
 
+![box-adb — We Rewrote ADB in Rust. Up to 823× Faster.](../assets/box-adb-pr-1-benchmark_en.png)
+
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *Coming Soon*
 Companion control layer for the `box-*` ecosystem. Repository initialized — details and releases coming soon.
 

@@ -43,6 +43,8 @@
 - **最高提速 823×**：USB 下 720p 缓存截图低至 1.51 ms，UI 树快照仅需 3.82 ms。
 - **专为 AI Agent 设计**：结构化 UI 树快照、按节点精确点击/滑动，以及 UTF-8 直接注入（完整保留越南语变音符号与 Emoji）。
 
+![box-adb — We Rewrote ADB in Rust. Up to 823× Faster.](../assets/box-adb-pr-1-benchmark_en.png)
+
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *即将推出*
 `box-*` 生态系统的配套控制层。仓库已初始化，详细信息与发布版本即将推出。
 

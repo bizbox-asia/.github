@@ -43,6 +43,8 @@ ADB viết lại bằng Rust — phát hành dưới dạng thư viện Rust, CL
 - **Nhanh hơn tới 823×**: Chụp màn hình 720p cached 1.51 ms và chụp UI tree 3.82 ms qua USB.
 - **Thiết kế cho AI Agent**: Snapshot UI tree có cấu trúc, thao tác tap/swipe theo node, nhập trực tiếp tiếng Việt có dấu và emoji qua UTF-8 không bị lỗi Telex.
 
+![box-adb — Viết lại ADB bằng Rust. Nhanh hơn tới 823×.](../assets/box-adb-pr-1-benchmark_vi.png)
+
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *Sắp ra mắt*
 Lớp điều khiển đồng hành cho hệ sinh thái `box-*`. Kho mã nguồn đã được khởi tạo — thông tin chi tiết và bản phát hành sẽ cập nhật sớm.
 
