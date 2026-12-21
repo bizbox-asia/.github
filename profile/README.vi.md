@@ -54,6 +54,8 @@ Native TTS Engine độc lập, **không dùng adapter model bên thứ ba** và
 - **Tiếng Việt 6 thanh điệu & chuẩn phát sóng**: Hỗ trợ EN-VI code-switching, hội thoại đa vai (`stereo_split`), và true-peak limiter `-1.0 dBTP` cam kết 0 clip.
 - **100% sạch bản quyền thương mại**: Kiểm toán `bundle_manifest.json` fail-closed và 13 hard guardrails chỉ cho phép tài sản Apache 2.0 / MIT / CC0.
 
+> 🎬 **Video Demo Giọng Đọc Đa Vai 5 Phút (9:16):** [Xem `bizvoice-demo-5min.mp4`](../assets/bizvoice-demo-5min.mp4) ([Tải trực tiếp](https://github.com/bizbox-asia/.github/raw/main/assets/bizvoice-demo-5min.mp4))
+
 ### `creator-studio` — Studio Quản lý Sản xuất Phim & Hoạt hình (*Sắp ra mắt*)
 Không gian quản lý sản xuất toàn diện (`@bizbox/creator-studio`) xây dựng với **React 19, Vite 8, TypeScript và Tailwind CSS v4**.
 - **Quy trình sản xuất khép kín**: Các module theo kiến trúc VSA cho brief, kịch bản, nhân vật, thế giới, moodboard, storyboard, tài nguyên, timeline, job render, review và xuất bản.

@@ -54,6 +54,8 @@
 - **越南语优先与广播级音质**：专为越南语六声调、英越混读及多角色对话优化（`stereo_split`，`-1.0 dBTP` 真峰值限幅器确保零削波）。
 - **天生商用合规**：Fail-Closed 的 `bundle_manifest.json` 校验与 13 项硬性护栏，仅允许 Apache 2.0 / MIT / CC0 资产。
 
+> 🎬 **5 分钟多角色语音演示视频 (9:16)：** [观看 `bizvoice-demo-5min.mp4`](../assets/bizvoice-demo-5min.mp4)（[直接下载](https://github.com/bizbox-asia/.github/raw/main/assets/bizvoice-demo-5min.mp4)）
+
 ### `creator-studio` — 动画与影视制作工作台（*即将推出*）
 基于 **React 19、Vite 8、TypeScript 与 Tailwind CSS v4** 构建的一站式制作管理工作区（`@bizbox/creator-studio`）。
 - **完整制作管线**：采用 VSA 垂直切片架构，覆盖创意简报、剧本、角色、世界观、情绪板、分镜、资产、时间轴、渲染任务、审核与发布。

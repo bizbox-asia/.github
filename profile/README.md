@@ -54,6 +54,8 @@ An independent, pure-native TTS engine with **zero third-party model adapters** 
 - **Vietnamese-first & broadcast-safe**: Tuned for 6-tone Vietnamese, EN-VI code-switching, and multi-speaker dialogue (`stereo_split`, `-1.0 dBTP` true-peak limiter with 0 clipping).
 - **Commercial-safe by construction**: Fail-closed `bundle_manifest.json` verification and 13 hard guardrails enforcing Apache 2.0 / MIT / CC0 assets only.
 
+> 🎬 **5-Minute Multi-Speaker Voice Demo (9:16):** [Watch `bizvoice-demo-5min.mp4`](../assets/bizvoice-demo-5min.mp4) ([Direct Raw](https://github.com/bizbox-asia/.github/raw/main/assets/bizvoice-demo-5min.mp4))
+
 ### `creator-studio` — Animation & Film Production Studio (*Coming Soon*)
 End-to-end production management workspace (`@bizbox/creator-studio`) built with **React 19, Vite 8, TypeScript, and Tailwind CSS v4**.
 - **Full production pipeline**: Vertical-slice modules for briefs, scripts, characters, worlds, moodboards, storyboards, assets, timelines, render jobs, reviews, and publishing.
