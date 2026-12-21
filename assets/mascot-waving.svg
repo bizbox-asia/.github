@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="BizBox Agent mascot — waving">
+  <title>Biz — Waving</title>
+  <desc>Friendly box-headed agent character with right arm raised in a wave gesture.</desc>
+
+  <!-- Guiding star -->
+  <path d="M 120 14 L 124 24 L 134 28 L 124 32 L 120 42 L 116 32 L 106 28 L 116 24 Z" fill="#D4AF37"/>
+  <line x1="120" y1="44" x2="120" y2="52" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Body -->
+  <rect x="40" y="52" width="160" height="160" rx="32" fill="#0A1F44"/>
+
+  <!-- Left side nub (resting) -->
+  <rect x="32" y="128" width="10" height="22" rx="3" fill="#D4AF37"/>
+
+  <!-- Right arm raised (waving) -->
+  <!-- Upper arm -->
+  <rect x="198" y="62" width="10" height="34" rx="3" fill="#D4AF37" transform="rotate(20 203 79)"/>
+  <!-- Hand -->
+  <circle cx="216" cy="58" r="9" fill="#D4AF37"/>
+
+  <!-- Eyes (slightly squinted — happy wave) -->
+  <circle cx="92" cy="118" r="10" fill="#FFFFFF"/>
+  <circle cx="148" cy="118" r="10" fill="#FFFFFF"/>
+  <circle cx="93" cy="120" r="4" fill="#0A1F44"/>
+  <circle cx="149" cy="120" r="4" fill="#0A1F44"/>
+
+  <!-- Open smile (wider) -->
+  <path d="M 96 152 Q 120 176 144 152 Q 120 164 96 152 Z" fill="#FFFFFF"/>
+
+  <!-- Cheek dots -->
+  <circle cx="74" cy="142" r="3" fill="#D4AF37" opacity="0.6"/>
+  <circle cx="166" cy="142" r="3" fill="#D4AF37" opacity="0.6"/>
+
+  <!-- B mark on chest -->
+  <g transform="translate(106, 180)">
+    <rect x="0" y="0" width="28" height="6" rx="1.5" fill="#D4AF37"/>
+    <rect x="0" y="12" width="28" height="6" rx="1.5" fill="#D4AF37"/>
+    <rect x="0" y="0" width="6" height="18" rx="1.5" fill="#D4AF37"/>
+  </g>
+
+  <!-- Feet -->
+  <rect x="78" y="212" width="22" height="14" rx="4" fill="#D4AF37"/>
+  <rect x="140" y="212" width="22" height="14" rx="4" fill="#D4AF37"/>
+</svg>
