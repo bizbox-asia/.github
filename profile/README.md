@@ -72,7 +72,7 @@ Independent metadata and dynamic data platform built with **Go, PostgreSQL, and 
 
 - **[`store`](https://github.com/bizbox-asia/store)** — Multi-provider SQL abstraction layer for Go (PostgreSQL, MySQL, SQL Server, BadgerKV) with a generic repository pattern.
 - **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)** — Fast, single-binary Go MCP server for the Plane REST API.
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — Scanning utility in the `bizbox-asia` toolbox.
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — High-speed, cross-platform disk usage analyzer and interactive terminal file explorer written in Go (up to **372k ops/sec** on macOS via `getdirentries64`).
 
 ---
 

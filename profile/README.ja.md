@@ -72,7 +72,7 @@ Rust で再実装された ADB ツールキット — Rust ライブラリ、ホ
 
 - **[`store`](https://github.com/bizbox-asia/store)** — ジェネリックリポジトリパターンを備えた Go 向けマルチプロバイダー SQL 抽象化レイヤー（PostgreSQL、MySQL、SQL Server、BadgerKV）。
 - **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)** — Plane REST API 向けの高速・単一バイナリ Go MCP サーバー。
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — `bizbox-asia` ツールボックスのスキャンユーティリティ。
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — Go製の高速・クロスプラットフォームなディスク使用量アナライザー兼インタラクティブTUIファイルエクスプローラー（macOSの `getdirentries64` で最大 **372k ops/sec**）。
 
 ---
 

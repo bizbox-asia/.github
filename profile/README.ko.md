@@ -72,7 +72,7 @@ Rust로 재작성된 ADB 툴킷 — Rust 라이브러리, 호스트 CLI, **30개
 
 - **[`store`](https://github.com/bizbox-asia/store)** — 제네릭 리포지토리 패턴을 제공하는 Go 다중 프로바이더 SQL 추상화 계층(PostgreSQL, MySQL, SQL Server, BadgerKV).
 - **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)** — Plane REST API용 고속 단일 바이너리 Go MCP 서버.
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — `bizbox-asia` 툴박스의 스캔 유틸리티.
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — Go로 작성된 고속 크로스 플랫폼 디스크 사용량 분석기 및 인터랙티브 터미널 파일 탐색기(macOS `getdirentries64` 기반 최대 **372k ops/sec**).
 
 ---
 

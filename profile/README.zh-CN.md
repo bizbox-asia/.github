@@ -72,7 +72,7 @@
 
 - **[`store`](https://github.com/bizbox-asia/store)** — Go 多数据库 SQL 抽象层（PostgreSQL、MySQL、SQL Server、BadgerKV），提供泛型仓储模式。
 - **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)** — 面向 Plane REST API 的高性能单二进制 Go MCP 服务器。
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — `bizbox-asia` 工具箱中的扫描实用工具。
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — 基于 Go 开发的高速跨平台磁盘空间分析器与交互式终端文件浏览器（macOS 下通过 `getdirentries64` 可达 **372k ops/sec**）。
 
 ---
 

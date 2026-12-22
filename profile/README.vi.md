@@ -72,7 +72,7 @@ Nền tảng metadata và dữ liệu động độc lập xây dựng với **G
 
 - **[`store`](https://github.com/bizbox-asia/store)** — Lớp trừu tượng hóa SQL đa nhà cung cấp cho Go (PostgreSQL, MySQL, SQL Server, BadgerKV) theo mẫu repository tổng quát.
 - **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)** — Go MCP server đơn binary tốc độ cao cho Plane REST API.
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — Công cụ quét tiện ích trong bộ công cụ `bizbox-asia`.
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)** — Công cụ phân tích dung lượng ổ đĩa tốc độ cao đa nền tảng và trình duyệt file tương tác trên terminal viết bằng Go (đạt tới **372k ops/sec** trên macOS qua `getdirentries64`).
 
 ---
 
