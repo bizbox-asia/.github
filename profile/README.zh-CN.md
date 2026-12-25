@@ -8,11 +8,11 @@
 <h3 align="center">Built on solid ground.</h3>
 
 <p align="center">
-  来自 <a href="https://bizbox.asia">bizbox.asia</a> 的模块化基础设施、Agent 网格、设备自动化、原生语音合成与影视动画制作平台。
+  来自 <a href="https://bizbox.asia">bizbox.asia</a> 的模块化基础设施、Agent 网格、设备与浏览器自动化、原生语音合成与影视动画制作平台。
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <a href="./README.vi.md">Tiếng Việt</a> · <b>简体中文</b> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a>
+  <a href="./README.md">English</a> · <a href="./README.vi.md">Tiếng Việt</a> · <b>简体中文</b> · <a href="./README.zh-HK.md">繁體中文 (香港)</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.es.md">Español</a> · <a href="./README.pt-BR.md">Português</a> · <a href="./README.id.md">Bahasa Indonesia</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.hi.md">हिन्दी</a> · <a href="./README.ar.md">العربية</a> · <a href="./README.th.md">ไทย</a>
 </p>
 
 ---
@@ -23,6 +23,7 @@
 | :--- | :--- | :--- | :--- |
 | **[`a2a`](https://github.com/bizbox-asia/a2a)** | Agent 网格 | Rust · Iroh QUIC · MCP | 单一 Rust 二进制文件，将运行 AI 编程助手的所有机器连接为一个命名 A2A 网格——无需开放端口，无需 VPN。 |
 | **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | 设备自动化 | Rust · ADB · 30 MCP Tools | 纯 Rust 重写的 ADB 客户端与投屏工具（`box-mirror`），速度最高提升 **823×**，支持结构化 UI 树与 UTF-8 直接输入。 |
+| **[`kite`](https://github.com/bizbox-asia/kite)** | 浏览器自动化 | Go · Direct CDP · 61 MCP Tools | 基于直连 CDP 的高性能 Go 浏览器自动化核心与 61 工具 MCP 服务器 —— 端到端快 **3.99×**（页面读取快 **37.30×**），内置反检测与 `--human-input`。 |
 | **[`box-control`](https://github.com/bizbox-asia/box-control)** | 控制层 | *即将推出* | `box-*` 自动化生态的配套控制组件。 |
 | **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | 原生语音 / TTS | *即将推出* · C++17/ggml · GGUF v3 | 独立原生多角色 TTS 引擎（零第三方模型适配器），针对越南语六声调与多角色对话深度优化。 |
 | **`creator-studio`** | 制作工作台 | *即将推出* · React 19 · TypeScript | 动画与影视制作管理平台——涵盖角色、世界观、剧本、分镜、时间轴、渲染任务、审核与发布。 |
@@ -44,6 +45,14 @@
 - **专为 AI Agent 设计**：结构化 UI 树快照、按节点精确点击/滑动，以及 UTF-8 直接注入（完整保留越南语变音符号与 Emoji）。
 
 ![box-adb — We Rewrote ADB in Rust. Up to 823× Faster.](../assets/box-adb-pr-1-benchmark_en.png)
+
+### [`kite`](https://github.com/bizbox-asia/kite) — 高性能 Go 浏览器自动化与 61 工具 MCP 服务器
+单一静态 Go 二进制文件，通过 **WebSocket 或 Pipe CDP** 直接与 Chromium 通信 —— 零 Node.js 运行时开销，零盲目等待（`npx -y @bizbox/kite-mcp`）。
+- **快于 Rust 与 Node.js 技术栈**：在 15 个真实 GitHub 页面上端到端比 BrowserOS neo (Rust) 快 **3.99×**（页面读取快 **37.30×**，中位耗时 **45 ms** vs **1,642 ms**），由 Go 端快照缓存与批量 `EvalBatch` 驱动。
+- **内置反检测与 `--human-input`**：默认关闭 `Runtime` 域（避免 `Runtime.enable` 泄露），对齐 UA-CH 与 `navigator.platform`，代理 WebRTC 防泄露策略，Fail-Closed 的 `kite-profile.json` 及三次缓动拟人鼠标轨迹。
+- **零猜测 DOM 稳定等待与 61 个 MCP 工具**：通过页面内 Mutation 计数器感知 DOM 静止，配合单次调用 `act`、分页 `read`/`snapshot`、Shadow DOM/iframe 引用及严格 `os.Root` 路径沙箱。
+
+![Kite (Go) vs BrowserOS neo (Rust) — 真实 MCP 基准测试](../assets/kite-vs-browseros.jpg)
 
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *即将推出*
 `box-*` 生态系统的配套控制层。仓库已初始化，详细信息与发布版本即将推出。

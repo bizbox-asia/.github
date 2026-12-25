@@ -8,11 +8,11 @@
 <h3 align="center">Built on solid ground.</h3>
 
 <p align="center">
-  <a href="https://bizbox.asia">bizbox.asia</a> が開発するモジュラーインフラ、エージェントメッシュ、デバイス自動化、ネイティブ音声合成、映像制作プラットフォーム。
+  <a href="https://bizbox.asia">bizbox.asia</a> が開発するモジュラーインフラ、エージェントメッシュ、デバイス・ブラウザ自動化、ネイティブ音声合成、映像制作プラットフォーム。
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <a href="./README.vi.md">Tiếng Việt</a> · <a href="./README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="./README.ko.md">한국어</a>
+  <a href="./README.md">English</a> · <a href="./README.vi.md">Tiếng Việt</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-HK.md">繁體中文 (香港)</a> · <b>日本語</b> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.es.md">Español</a> · <a href="./README.pt-BR.md">Português</a> · <a href="./README.id.md">Bahasa Indonesia</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.hi.md">हिन्दी</a> · <a href="./README.ar.md">العربية</a> · <a href="./README.th.md">ไทย</a>
 </p>
 
 ---
@@ -23,6 +23,7 @@
 | :--- | :--- | :--- | :--- |
 | **[`a2a`](https://github.com/bizbox-asia/a2a)** | エージェントメッシュ | Rust · Iroh QUIC · MCP | AI コーディングエージェントが稼働するあらゆるマシンを1つの名前付き A2A メッシュに統合する単一 Rust バイナリ。ポート開放・VPN 不要。 |
 | **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | デバイス自動化 | Rust · ADB · 30 MCP Tools | 純粋な Rust 製 ADB クライアント＆画面ミラーリング（`box-mirror`）。構造化 UI ツリーと直接 UTF-8 入力により最大 **823× 高速化**。 |
+| **[`kite`](https://github.com/bizbox-asia/kite)** | ブラウザ自動化 | Go · Direct CDP · 61 MCP Tools | Direct CDP 上に構築された高速 Go ブラウザ自動化コア＆61ツール MCP サーバー — E2E **3.99× 高速**（読み取り **37.30× 高速**）、ステルス＆`--human-input` 搭載。 |
 | **[`box-control`](https://github.com/bizbox-asia/box-control)** | 制御レイヤー | *Coming Soon* | `box-*` 自動化エコシステム向けのコンパニオン制御コンポーネント。 |
 | **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | ネイティブ音声 / TTS | *Coming Soon* · C++17/ggml · GGUF v3 | サードパーティ製モデルアダプターに依存しない独立型マルチスピーカー TTS エンジン。ベトナム語6声調と対話音声に最適化。 |
 | **`creator-studio`** | 制作スタジオ | *Coming Soon* · React 19 · TypeScript | アニメーション・映像制作管理ツール（キャラクター、世界観、脚本、絵コンテ、タイムライン、レンダー管理、レビュー、公開）。 |
@@ -44,6 +45,14 @@ Rust で再実装された ADB ツールキット — Rust ライブラリ、ホ
 - **AI エージェント最適化**: 構造化 UI ツリー取得、ノード指定のタップ・スワイプ、UTF-8 直接注入（ベトナム語声調記号や絵文字の文字化けなし）。
 
 ![box-adb — We Rewrote ADB in Rust. Up to 823× Faster.](../assets/box-adb-pr-1-benchmark_en.png)
+
+### [`kite`](https://github.com/bizbox-asia/kite) — 高速 Go ブラウザ自動化 & 61 ツール MCP サーバー
+単一の静的 Go バイナリが **WebSocket または Pipe CDP** で Chromium と直接通信 — Node.js ランタイム不要、盲目的なスリープ不要（`npx -y @bizbox/kite-mcp`）。
+- **Rust / Node.js スタックを上回る速度**: 実 GitHub 15 ページで BrowserOS neo (Rust) 比 E2E **3.99× 高速**（ページ読み取り **37.30× 高速**、中央値 **45 ms** vs **1,642 ms**）。Go 側スナップショットキャッシュと `EvalBatch` により実現。
+- **アンチディテクト & `--human-input` 標準搭載**: `Runtime` ドメインはデフォルト無効（`Runtime.enable` 検出回避）、UA-CH と `navigator.platform` の整合性維持、プロキシ時の WebRTC リーク対策、Fail-Closed な `kite-profile.json`、三次イージング擬人マウス軌道に対応。
+- **推測なしの DOM 安定待機 & 61 MCP ツール**: ページ内 Mutation カウンターによる安定検知、単一コールの `act`、ページネーション `read`/`snapshot`、Shadow DOM/iframe 参照、`os.Root` による厳格なパス閉じ込めを搭載。
+
+![Kite (Go) vs BrowserOS neo (Rust) ベンチマーク](../assets/kite-vs-browseros.jpg)
 
 ### [`box-control`](https://github.com/bizbox-asia/box-control) — *Coming Soon*
 `box-*` エコシステム向けのコンパニオン制御レイヤー。リポジトリ作成済み — 詳細およびリリースは近日公開予定です。
