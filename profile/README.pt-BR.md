@@ -8,7 +8,7 @@
 <h3 align="center">Built on solid ground.</h3>
 
 <p align="center">
-  Ferramentas de infraestrutura, malhas de agentes, automação de dispositivos e navegadores, síntese de voz nativa e estúdios de produção da <a href="https://bizbox.asia">bizbox.asia</a>.
+  Ferramentas para desenvolvedores, redes de agentes, automação de dispositivos e navegadores, síntese de voz e estúdios de produção da <a href="https://bizbox.asia">bizbox.asia</a>.
 </p>
 
 <p align="center">
@@ -21,61 +21,59 @@
 
 | Projeto | Domínio | Stack | Resumo |
 | :--- | :--- | :--- | :--- |
-| **[`a2a`](https://github.com/bizbox-asia/a2a)** | Agent Mesh | Rust · Iroh QUIC · MCP | Binário único em Rust que une máquinas com agentes AI em uma malha A2A nomeada, sem portas abertas nem VPN. |
-| **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | Device Automation | Rust · ADB · 30 MCP Tools | Cliente ADB e espelhamento (`box-mirror`) em Rust puro, até **823× mais rápido**, com árvore UI e UTF-8 direto. |
-| **[`kite`](https://github.com/bizbox-asia/kite)** | Browser Automation | Go · Direct CDP · 61 MCP Tools | Núcleo de automação de navegadores em Go e servidor MCP com 61 ferramentas sobre CDP direto, **3,99× mais rápido** ponta a ponta (**37,30×** na leitura), com anti-detect e `--human-input`. |
-| **[`box-control`](https://github.com/bizbox-asia/box-control)** | Control Layer | *Em breve* | Camada de controle complementar para as ferramentas `box-*`. |
-| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Native Speech / TTS | *Em breve* · Rust · C++17 · GGUF v3 | Motor TTS nativo em Rust e C++17 (`v0.3.3`, **92.1 MB** GGUF v3) para vietnamita de 6 tons, diálogos, WebGPU/WASM e GTX 1080 Ti `sm_61`. |
-| **`creator-studio`** | Production Studio | *Em breve* · React 19 · TypeScript | Gestão de produção de animação e cinema: roteiros, personagens, mundos, storyboards, timelines, renders e publicação. |
-| **`meta-engine`** | Dynamic Data & Schema | *Em breve* · Go · PostgreSQL · React | Motor headless de schemas e dados dinâmicos com `metasync`, OpenAPI 3.1, migrações seguras e RBAC. |
+| **[`a2a`](https://github.com/bizbox-asia/a2a)** | Rede de Agentes | Rust · Iroh · MCP | Conecta agentes de programação AI entre suas máquinas em uma rede compartilhada sem abrir portas ou usar VPN. |
+| **[`box-adb`](https://github.com/bizbox-asia/box-adb)** | Automação Mobile | Rust · ADB · MCP | Controla e espelha dispositivos Android via Rust e agentes AI, até **823× mais rápido** que o `adb`, com entrada UTF-8 direta. |
+| **[`kite`](https://github.com/bizbox-asia/kite)** | Automação Web | Go · CDP · MCP | Motor em Go e servidor MCP de 61 ferramentas para controlar o Chromium, **3,99× mais rápido** com antidetecção nativa. |
+| **[`box-control`](https://github.com/bizbox-asia/box-control)** | Camada de Controle | *Em breve* | Camada de controle complementar para as ferramentas `box-*`. |
+| **[`biz-voice`](https://github.com/bizbox-asia/biz-voice)** | Voz Nativa / TTS | *Em breve* · Rust · C++17 · WebGPU | Motor TTS leve (**92.1 MB**) para uso local e servidor, otimizado para vietnamita de 6 tons e diálogos. |
+| **`creator-studio`** | Estúdio de Produção | *Em breve* · React · TypeScript | Espaço de gestão para equipes de cinema e animação: roteiros, storyboards, renders e publicação. |
+| **`meta-engine`** | Dados e Schemas | *Em breve* · Go · PostgreSQL · React | Conecta-se a bancos PostgreSQL existentes para gerar APIs REST, documentação e controle de acesso. |
 
 ---
 
 ## Visão detalhada
 
-### [`a2a`](https://github.com/bizbox-asia/a2a): Agents-to-Agents Mesh
-Binário único em Rust que une máquinas com agentes AI em uma malha A2A nomeada, sem portas abertas nem VPN.
+### [`a2a`](https://github.com/bizbox-asia/a2a): Rede Agents-to-Agents
+Conecta agentes de programação AI entre notebooks, desktops e servidores em uma rede compartilhada. Compatível com OpenCode, Antigravity, Claude Code, Codex, Gemini e clientes MCP padrão sem abrir portas ou VPN.
 
-### [`box-adb`](https://github.com/bizbox-asia/box-adb): Pure-Rust ADB & Device Automation
-Cliente ADB e espelhamento (`box-mirror`) em Rust puro, até **823× mais rápido**, com árvore UI e UTF-8 direto.
+### [`box-adb`](https://github.com/bizbox-asia/box-adb): ADB e Automação em Rust
+Inclui biblioteca Rust, CLI, **servidor MCP com 30 ferramentas** e espelhamento de tela `box-mirror`. Captura tela 720p em 1.51 ms e árvore UI em 3.82 ms (até **823× mais rápido**), com toques por elemento e texto UTF-8 direto.
 
 ![box-adb](../assets/box-adb-pr-1-benchmark_pt-BR.png)
 
-### [`kite`](https://github.com/bizbox-asia/kite): Go Browser Automation & 61-Tool MCP Server
-Binário estático único em Go falando **WebSocket ou Pipe CDP** diretamente com o Chromium sem Node.js nem esperas fixas, **3,99× mais rápido** ponta a ponta (**37,30×** na leitura de páginas), com anti-detect nativo, `--human-input`, espera DOM por mutações e 61 ferramentas MCP.
+### [`kite`](https://github.com/bizbox-asia/kite): Automação Web em Go e 61 Ferramentas MCP
+Binário único em Go que controla o Chromium diretamente (`npx -y @bizbox/kite-mcp`). É **3,99× mais rápido** ponta a ponta (**37,30×** na leitura de páginas) que o BrowserOS neo, com antidetecção, entrada natural e 61 ferramentas MCP.
 
 ![kite](../assets/kite-vs-browseros.jpg)
 
 ### [`box-control`](https://github.com/bizbox-asia/box-control) (*Em breve*)
 Camada de controle complementar para o ecossistema `box-*`.
 
-### [`biz-voice`](https://github.com/bizbox-asia/biz-voice): Native Multi-Speaker TTS Engine (*Em breve*, `v0.3.3`)
-Motor TTS nativo em Rust e C++17/`ggml` (`Formula C-Flow v2`) sem adaptadores de terceiros nem PyTorch ou Triton em produção ([voice.bizbox.asia](https://voice.bizbox.asia)). Empacota 50 vozes em um arquivo GGUF v3 de **92.1 MB** com decodificador FP32 Stateful 320 ms Vocos 24 kHz (`0.00000000` de erro), carrega em CPU em **0.45 s**, alcança **0.087 RTF** (**11.5x** em tempo real) na GTX 1080 Ti (`sm_61`) e kernels AVX2 `I2_S` até **6.00×** mais rápidos. Inclui `bizvoice-rs`, `bizvoice-server` (Axum HTTP + WS `/v1/tts/stream` com cancelamento barge-in), `bizvoice-mcp` e `bizvoice-wasm` (WASM SIMD128 + WebGPU), limitador `-1.0 dBTP` (0 clipping) e verificação SHA-256 via `bundle_manifest.json`.
+### [`biz-voice`](https://github.com/bizbox-asia/biz-voice): Motor TTS Nativo Multi-Locutor (*Em breve*)
+Motor de texto para fala compacto (**92.1 MB**) feito em Rust e C++17 sem Python ou PyTorch em produção ([voice.bizbox.asia](https://voice.bizbox.asia)). Suporta vietnamita de 6 tons, mistura inglês-vietnamita e diálogos com exportação de áudio e legendas. Carrega em **0.45 s** na CPU, atinge **11.5x** em tempo real na GTX 1080 Ti e roda no navegador com WebGPU e WebAssembly, além de oferecer API REST compatível com OpenAI, WebSocket e servidor MCP.
 
-<p align="center">
-  <img src="../assets/bizvoice-pr-benchmark.png" alt="BizBox x Biz Voice 92.1 MB Native Vietnamese TTS Benchmark" width="360" />
-</p>
+![BizBox x Biz Voice 92.1 MB Native Vietnamese TTS Benchmark](../assets/bizvoice-pr-benchmark.png)
 
 **Demo de voz multi-locutor de 5 min (9:16):** [Assistir `bizvoice-demo-5min.mp4`](../assets/bizvoice-demo-5min.mp4) ([Download direto](https://github.com/bizbox-asia/.github/raw/main/assets/bizvoice-demo-5min.mp4))
 
-### `creator-studio`: Animation & Film Production Studio (*Em breve*)
-Gestão de produção de animação e cinema: roteiros, personagens, mundos, storyboards, timelines, renders e publicação.
+### `creator-studio`: Estúdio de Produção de Cinema e Animação (*Em breve*)
+Espaço único para gerenciar roteiros, personagens, storyboards, timelines, renders, revisões e publicação.
 
-### `meta-engine`: Headless Dynamic Schema & Data Engine (*Em breve*)
-Motor headless de schemas e dados dinâmicos com `metasync`, OpenAPI 3.1, migrações seguras e RBAC.
+### `meta-engine`: Motor Dinâmico de Dados e Schemas (*Em breve*)
+Conecta-se a bancos PostgreSQL existentes sem reescrever tabelas para gerar APIs REST, documentação OpenAPI, migrações seguras e controle de acesso por funções.
 
 ---
 
 ## Mais ferramentas e open source
 
-- **[`store`](https://github.com/bizbox-asia/store)**: Multi-provider SQL abstraction layer for Go (PostgreSQL, MySQL, SQL Server, BadgerKV).
-- **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)**: Single-binary Go MCP server for the Plane REST API.
-- **[`boxscan`](https://github.com/bizbox-asia/boxscan)**: Cross-platform disk usage analyzer and terminal file explorer in Go (up to **372k ops/sec** on macOS via `getdirentries64`).
+- **[`store`](https://github.com/bizbox-asia/store)**: Camada SQL unificada para Go compatível com PostgreSQL, MySQL, SQL Server e BadgerKV.
+- **[`plane-mcp`](https://github.com/bizbox-asia/plane-mcp)**: Servidor MCP em Go de binário único para gerenciar projetos e tarefas no Plane via API.
+- **[`boxscan`](https://github.com/bizbox-asia/boxscan)**: Analisador de uso de disco multiplataforma e explorador de arquivos no terminal em Go.
 
 ---
 
 <p align="center">
-  <img src="../assets/mascot-with-logo.svg" alt="Biz, BizBox Agent Mascot" height="64" />
+  <img src="../assets/mascot-with-logo.svg" alt="Biz, mascote do BizBox Agent" height="64" />
 </p>
 
 <p align="center">
